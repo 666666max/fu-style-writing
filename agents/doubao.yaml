@@ -1,0 +1,7 @@
+interface:
+  display_name: "赋体骈文创作"
+  short_description: "四六骈赋与楚辞骚体的创作规范"
+  default_prompt: "使用 $fu-style-writing 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
